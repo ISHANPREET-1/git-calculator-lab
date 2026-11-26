@@ -8,7 +8,7 @@ def multiply(a, b):
     return a * b
 
 def divide(a, b):
-    return float(a) / b
+    return round(float(a) / b, 2)
 
 if __name__ == "__main__":
     print("Simple Python Calculator")
