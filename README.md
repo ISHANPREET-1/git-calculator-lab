@@ -4,4 +4,4 @@ A basic command-line calculator for the UCS 745 Cloud and DevOps Git lab.
 
 ## Features
 - Addition, subtraction, multiplication, and division.
-- Status: Initial version.
+- Status: Version A, safe divide
